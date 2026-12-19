@@ -297,3 +297,5 @@ For issues, suggestions, or contributions, please contact the development team.
 **Note**: This is a college project demonstration. For production use, additional security measures and error handling should be implemented.#   c o l l e g e - a t t e n d e n c e - s y s t e m  
  #   c o l l e g e - a t t e n d e n c e - s y s t e m  
  # college-attendence-system
+#   c o l l e g e - a t t e n d e n c e - s y s t e m  
+ 
