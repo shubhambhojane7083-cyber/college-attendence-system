@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /backend/
+Disallow: /database/
+Disallow: /install.php
+
+Sitemap: http://localhost/sitemap.xml

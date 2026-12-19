@@ -1,0 +1,13 @@
+# Disable directory listing
+Options -Indexes
+
+# Prevent access to all files
+Order allow,deny
+Deny from all
+
+# Allow access from localhost only for specific files
+<Files ~ "\.(sql)$">
+    Order deny,allow
+    Deny from all
+    Allow from 127.0.0.1
+</Files>

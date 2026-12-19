@@ -1,0 +1,104 @@
+# Dependencies
+/node_modules
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
+
+# Production
+/build
+/dist
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+*.vim
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Logs
+logs
+*.log
+
+# Database
+*.sql
+*.db
+
+# Temporary files
+tmp/
+temp/
+
+# Configuration files that might contain sensitive information
+config.php
+.env
+!.env.example
+
+# Backup files
+*.bak
+*.backup
+
+# IDE specific files
+*.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Composer
+composer.phar
+/vendor/
+
+# PHPUnit
+/phpunit.xml
+/_coverage
+
+# Bitrix
+/bitrix/
+
+# Laravel
+/storage/*.key
+/homestead.yaml
+/homestead.json
+/npm-debug.log
+/.vagrant
+/.env.testing
+/.env.example
+
+# Symfony
+/app/config/parameters.yml
+/app/config/parameters.yml.dist
+
+# Zend Framework
+/data/cache
+/data/log
+/data/session
+/data/tmp
+
+# Composer
+/composer.phar
+
+# Sass
+.sass-cache/
+
+# NetBeans
+/nbproject/
+
+# Eclipse
+/.metadata/
+/.plugins/
+/.settings/
